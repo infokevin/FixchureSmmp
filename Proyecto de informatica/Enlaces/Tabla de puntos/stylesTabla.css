@@ -1,0 +1,100 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    background-color: #f4f6f8;
+}
+
+/* ENCABEZADO */
+
+header{
+    background: #0d6efd;
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+
+header h1{
+    margin: 0;
+    font-size: 36px;
+}
+
+/* MENU */
+
+nav{
+    background: #1f2937;
+}
+
+nav ul{
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+}
+
+nav a{
+    display: block;
+    padding: 15px 25px;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover{
+    background: #0d6efd;
+}
+
+/* CONTENEDOR */
+
+.contenedor{
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 20px;
+}
+
+h2{
+    text-align: center;
+    color: #0d6efd;
+}
+
+.descripcion{
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+/* TABLA */
+
+table{
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    box-shadow: 0px 5px 15px rgba(0,0,0,0.1);
+}
+
+th, td{
+    padding: 12px;
+    text-align: center;
+}
+
+th{
+    background: #0d6efd;
+    color: white;
+}
+
+tr:nth-child(even){
+    background-color: #f2f2f2;
+}
+
+tr:hover{
+    background-color: #e2e8f0;
+}
+
+/* FOOTER */
+
+footer{
+    text-align: center;
+    padding: 20px;
+    background: #1f2937;
+    color: white;
+    margin-top: 40px;
+}
